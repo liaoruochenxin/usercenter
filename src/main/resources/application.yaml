@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: usercenter
+  profiles:
+    active:
+    - com
+server:
+  port: 8001
